@@ -1,0 +1,6 @@
+@API_de_Almoxarifado_Hospitalar_HostAddress = http://localhost:5138
+
+GET {{API_de_Almoxarifado_Hospitalar_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
